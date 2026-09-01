@@ -1,0 +1,32 @@
+# skillbox
+
+My Claude Code skills. This repo *is* `~/.claude/skills/`, so there is no copy step
+and the two can never drift.
+
+## New machine
+
+```bash
+git clone https://github.com/Mifaki/skillbox.git ~/.claude/skills
+```
+
+Restart Claude Code and the skills are live.
+
+## Sync
+
+```bash
+.bin/sync                  # commit local changes, pull, push
+.bin/sync "added foo"      # with your own commit message
+.bin/sync --status         # show pending changes, change nothing
+```
+
+## What's here
+
+| Source | Skills |
+|---|---|
+| Mine | `understand` |
+| [cursor/plugins · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills) | `blast-radius`, `how`, `why`, `teach`, `unslop`, `typescript-best-practices`, `principle-fix-root-causes`, `principle-prove-it-works`, `principle-laziness-protocol` |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | `diagnosing-bugs`, `grill-with-docs`, `grilling`, `domain-modeling`, `wizard` |
+| [Cloudflare](https://github.com/cloudflare/agents) | `cloudflare`, `agents-sdk`, `durable-objects`, `sandbox-sdk`, `wrangler`, `workers-best-practices`, `cloudflare-email-service`, `web-perf` |
+
+Skills whose frontmatter carries `disable-model-invocation: true` run only when
+invoked by name (`/teach`, `/grill-with-docs`); the rest can fire on their own.

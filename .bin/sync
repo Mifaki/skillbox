@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Sync ~/.claude/skills with its git remote.
+#   sync                 commit any local changes, pull, push
+#   sync "message"       same, with your own commit message
+#   sync --status        show what would be committed, change nothing
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+if [ "${1:-}" = "--status" ]; then
+  git status --short
+  git log --oneline @{u}.. 2>/dev/null | sed 's/^/unpushed /' || true
+  exit 0
+fi
+
+if [ -n "$(git status --porcelain)" ]; then
+  git add -A
+  git commit -qm "${1:-sync: $(date '+%Y-%m-%d %H:%M')}"
+  echo "committed local changes"
+fi
+
+git pull --rebase -q
+git push -q
+echo "synced with $(git remote get-url origin 2>/dev/null || echo '(no remote yet)')"
