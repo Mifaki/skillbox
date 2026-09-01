@@ -24,7 +24,7 @@ Restart Claude Code and the skills are live.
 | Source | Skills |
 |---|---|
 | Mine | `understand` |
-| [cursor/plugins · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills) | `blast-radius`, `how`, `why`, `teach`, `unslop`, `typescript-best-practices`, `principle-fix-root-causes`, `principle-prove-it-works`, `principle-laziness-protocol` |
+| [cursor/plugins · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills) | `blast-radius`, `how`, `why`, `teach`, `unslop`, `typescript-best-practices`, `principle-fix-root-causes`, `principle-prove-it-works`, `principle-laziness-protocol`, `principle-type-system-discipline`, `principle-boundary-discipline` |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | `diagnosing-bugs`, `grill-with-docs`, `grilling`, `domain-modeling`, `wizard` |
 | [Cloudflare](https://github.com/cloudflare/agents) | `cloudflare`, `agents-sdk`, `durable-objects`, `sandbox-sdk`, `wrangler`, `workers-best-practices`, `cloudflare-email-service`, `web-perf` |
 
