@@ -27,6 +27,7 @@ Restart Claude Code and the skills are live.
 | [cursor/plugins · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills) | `blast-radius`, `how`, `why`, `teach`, `unslop`, `typescript-best-practices`, `principle-fix-root-causes`, `principle-prove-it-works`, `principle-laziness-protocol`, `principle-type-system-discipline`, `principle-boundary-discipline` |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | `diagnosing-bugs`, `grill-with-docs`, `grilling`, `domain-modeling`, `wizard` |
 | [Cloudflare](https://github.com/cloudflare/agents) | `cloudflare`, `agents-sdk`, `durable-objects`, `sandbox-sdk`, `wrangler`, `workers-best-practices`, `cloudflare-email-service`, `web-perf` |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/tree/main/skills) | `brandkit`, `brutalist-skill`, `gpt-tasteskill`, `image-to-code-skill`, `imagegen-frontend-mobile`, `imagegen-frontend-web`, `minimalist-skill`, `redesign-skill`, `soft-skill`, `stitch-skill`, `taste-skill-v1`, `taste-skill-v2-experimental`, `taste-skill` |
 
 Skills whose frontmatter carries `disable-model-invocation: true` run only when
 invoked by name (`/teach`, `/grill-with-docs`); the rest can fire on their own.
